@@ -23,6 +23,9 @@ Evaluated with **RAGAS** on 20 questions: faithfulness 1.00 · answer relevancy 
 Semantic search over 85K+ product Q&A pairs, matching on intent instead of keywords.
 `Sentence Transformers` · `FAISS` · `Hugging Face`
 
+### [Resilient LLM Client — production patterns for LLM APIs](https://github.com/Rokiafaysal/resilient-llm-client)
+Async client that runs LLM requests concurrently, validates every response with Pydantic, and retries transient failures with exponential backoff and jitter. About 4x faster than sequential on a 20-request batch, with failure scenarios covered by mocked-transport tests.
+`asyncio` · `httpx` · `Pydantic` · `pytest` · `Groq (OpenAI-compatible API)`
 ---
 
 ##  Skills
