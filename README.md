@@ -12,7 +12,7 @@ I build LLM features end to end: retrieval, prompts, evaluation, safety checks, 
 ### [Mums — Arabic maternal-care AI assistant](https://github.com/Rokiafaysal/mums_chatbot)
 Arabic-first RAG assistant over 3,920 maternal and infant care articles, with a **medical safety layer** that blocks unsafe infant recommendations, plus voice input and output.
 `FastAPI` · `Docker` · `LlamaIndex` · `Qdrant` · `Cohere Aya` · `Whisper` · `Guardrails`
-*Graduation project (team of 3) — my part: <!-- اكتبي هنا انتي عملتي إيه بالظبط -->*
+*Graduation project (team of 3) — my part: scraped and built the 3,920-article Arabic dataset, co-built the full RAG chat pipeline, and owned the FastAPI backend and Docker setup.*
 
 ### [Advanced RAG Chatbot — chat with any PDF](https://github.com/Rokiafaysal/advanced-rag-chatbot)
 Retrieval with FAISS, reranking with a cross-encoder (bge-reranker), and answers grounded only in the document.
@@ -37,4 +37,4 @@ Turning my RAG chatbot into a production service: FastAPI + pgvector + function 
 
 ---
 
-📫 [LinkedIn](<!-- LINK -->) · ✉️ <!-- EMAIL -->
+📫 [LinkedIn](https://www.linkedin.com/in/rokia-faysal-824674283) · ✉️ Rokiafaysal44@gmail.com
